@@ -1,6 +1,6 @@
 cask "kanjo" do
-  version "0.6.20"
-  sha256 "41faf1fdadd86ff8eacdf72735b47deb5c662974085b6247e8af7f100b395a15"
+  version "0.6.21"
+  sha256 "e418314d1ec279da56bed3a77d6ded3cea79fcf91933c60d6a6ebe80ef2ba22b"
 
   url "https://github.com/mammut001/kanjo/releases/download/v#{version}/Kanjo-#{version}-macos.dmg"
   name "Kanjo"
